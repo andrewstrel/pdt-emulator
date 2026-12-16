@@ -1,0 +1,12 @@
+{
+  "version": "1.2",
+  "date": "16.12.2026",
+  "description": "Автоматическая установка обновлений и сворачиваемая панель команд.",
+  "sha256": {
+    "linux": "e9a043cbf83d3a6e20785d5903b9a391040a26d8805948cfb6e02ff8ee3563e1",
+    "windows": "b6c8af6a6fb94d1d3ede0f19ce79ac9f37671e696ffeb8e1227402e4347a321a"
+  },
+  "linux": "https://github.com/andrewstrel/pdt-emulator/releases/download/v1.2/pdt-emulator",
+  "windows": "https://github.com/andrewstrel/pdt-emulator/releases/download/v1.2/pdt-emulator.exe",
+  "signature": "a69141734c518902d76b68f5eced672f49931a5aabc60916a54cfb8ae3041ccae7d92728593070d9f710cfeb46afc569f20bdafc0762f4fdf6a1abb25b99910c"
+}
